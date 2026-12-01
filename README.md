@@ -32,5 +32,10 @@ A Figma account may be required to view the prototype.
 
 [View StyleMate Prototype on Figma](https://www.figma.com/proto/SnYpgKtOpgmslmWB2SIlsO/StyleMate-%E2%80%93-UI-UX-Design?node-id=1-2&p=f&t=i9TeEh9bnR3wXR1R-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)
 
+## Project Documents
+
+- [View StyleMate Project PDF](StyleMate-Project.pdf)
+- [View StyleMate Presentation](StyleMate_UIUX_Project_Presentation%20.pptx)
+
 ## Designer
 Rabisha Thanu
